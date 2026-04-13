@@ -7,7 +7,7 @@ import {
   SiGit,
   SiJenkins,
   SiHibernate,
-  SiApachemaven,
+  SiGradle,
 } from 'react-icons/si';
 import { FaJava, FaAws } from 'react-icons/fa';
 import { TbApi } from 'react-icons/tb';
@@ -24,9 +24,9 @@ const skills = [
   { name: 'PostgreSQL', level: 85, icon: SiPostgresql, color: '#336791', desc: 'Query optimization, indexing' },
   { name: 'Docker', level: 78, icon: SiDocker, color: '#2496ED', desc: 'Containerization, deployment' },
   { name: 'Jenkins / CI/CD', level: 76, icon: SiJenkins, color: '#D24939', desc: 'Pipeline automation, deployment' },
-  { name: 'Git & Maven', level: 88, icon: SiGit, color: '#F05032', desc: 'Version control, build management' },
+  { name: 'Git', level: 88, icon: SiGit, color: '#F05032', desc: 'Version control, branching strategies' },
   { name: 'AWS', level: 72, icon: FaAws, color: '#FF9900', desc: 'EC2, S3, RDS, cloud infrastructure' },
-  { name: 'Maven', level: 85, icon: SiApachemaven, color: '#C71A36', desc: 'Dependency & build lifecycle' },
+  { name: 'Gradle', level: 82, icon: SiGradle, color: '#02303A', desc: 'Build automation & dependency management' },
 ];
 
 const SkillCard = ({ skill, isInView, index }) => {

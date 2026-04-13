@@ -9,7 +9,7 @@ import { useSectionInView, staggerItem } from '../hooks/useAnimations';
 // If you have EmailJS keys, fill them in and set USE_EMAILJS = true.
 // Otherwise the form uses Web3Forms which works out of the box.
 // ──────────────────────────────────────────────────────────
-const WEB3FORMS_ACCESS_KEY = 'YOUR_ACCESS_KEY';
+const WEB3FORMS_ACCESS_KEY = '2555a19e-ff7e-4137-b9c4-fb99a97e72ae';
 // Get your free access key at https://web3forms.com (no signup, just enter your email)
 // ──────────────────────────────────────────────────────────
 
